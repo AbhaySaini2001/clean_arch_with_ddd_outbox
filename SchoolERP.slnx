@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="SchoolERP.Api/SchoolERP.Api.csproj" />
+    <Project Path="SchoolERP.Application/SchoolERP.Application.csproj" />
+    <Project Path="SchoolERP.Domain/SchoolERP.Domain.csproj" />
+    <Project Path="SchoolERP.Infrastructure/SchoolERP.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
